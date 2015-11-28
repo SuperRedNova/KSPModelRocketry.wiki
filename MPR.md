@@ -5,4 +5,4 @@
 
 ##Launchpad specs
 * launch rod 1/4" diameter and ? long
-* safety distance ?
+* safety distance 30 feet
