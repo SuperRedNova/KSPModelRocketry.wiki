@@ -7,5 +7,8 @@
 ##Motor Codes
 * [Standard](http://www.nar.org/standards-and-testing-committee/standard-motor-codes/)
 
+##High Powered Certification
+* [](http://www.nar.org/high-power-rocketry-info/)
+
 
 more references needed.
